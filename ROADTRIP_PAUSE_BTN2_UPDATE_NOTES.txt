@@ -1,0 +1,22 @@
+RoadTrip Pause Button Update (BTN2)
+==================================
+
+Added a race-only pause/resume function using BTN2.
+
+Behaviour:
+- During the active RoadTrip race, press BTN2 once to pause.
+- Press BTN2 again to resume.
+- While paused, RacingEngine_Update() is not called, so the car, obstacles,
+  distance, score, lives and finish progress are frozen.
+- The current race frame remains visible with a PAUSED overlay.
+- Background music is paused without resetting the selected scene track.
+- BTN2 still keeps its original back/menu function on the RoadTrip title screen.
+
+Modified files:
+- game_1/Game_1.c
+- game_1/BGMusic.c
+- game_1/BGMusic.h
+
+Hardware:
+- Uses existing BTN2 input on PC2 / EXTI2.
+- No CubeMX pin change required.

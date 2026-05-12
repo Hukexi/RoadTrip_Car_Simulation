@@ -1,0 +1,18 @@
+RoadTrip desert/coast visual stability patch
+
+Modified files:
+- game_1/Sprites/Sprites.h
+- game_1/Road/Road.h
+- game_1/Road/Road.c
+
+Changes:
+1. Desert cactus sprite was changed to a scene-select-style cactus with no black outline.
+2. Desert/coast temporary row-based cactus/palm drawing was removed so plants no longer pop in/out suddenly.
+3. Persistent roadside background elements now use a safe non-forest placement helper so scaled cacti/palms/signs/rocks stay outside the road shoulder.
+4. Coast palms are constrained close to the sand strip beside the road instead of the outer sea area.
+5. Cloud count was increased from 4 to 8 and respawn distribution was widened.
+6. Forest scene plant rendering logic was intentionally left unchanged.
+
+Validation:
+- arm-none-eabi-gcc is not installed in this environment, so a full embedded CMake build could not be completed here.
+- Road.c was syntax-checked with host gcc using the STM32L476xx define and project include paths. It passed with status 0; only expected STM32 HAL/CMSIS host-size warnings appeared.

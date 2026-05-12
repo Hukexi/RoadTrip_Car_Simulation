@@ -1,0 +1,32 @@
+RoadTrip Nitro Visual V2
+========================
+
+Purpose
+-------
+This update replaces the weak progress-bar-based nitro feedback with a more
+arcade-racing visual effect inspired by modern racing games:
+
+1. The car is visually lifted slightly during nitro to create space for exhaust.
+2. A twin blue/cyan/purple afterburner is drawn behind the car.
+3. The flame is animated with pulsing width, bright white core, cyan middle,
+   purple/blue outer glow, diagonal flares and small particles.
+4. Road warp streaks and side-screen speed lines are drawn while boost is active.
+5. The world scroll speed is increased more aggressively for a stronger boost feel.
+6. Nitro still lasts 3 seconds and remains invincible: obstacles do not reduce lives.
+7. The old large nitro progress bar is removed from the road area; HUD now shows
+   NITRO and the remaining seconds during boost.
+
+Key tuning values
+-----------------
+NITRO_DURATION_FRAMES = 90    (~3 seconds at the current game frame rate)
+NITRO_TARGET_SPEED    = 10.8
+NITRO_WORLD_MULT      = 2.25
+
+Files changed
+-------------
+game_1/RacingEngine/RacingEngine.c
+
+Hardware
+--------
+No wiring changes from FSR_Nitro_v1. The FSR remains on PA0/A0 using the voltage divider:
+3.3V -> FSR -> PA0/A0 -> 10k resistor -> GND.

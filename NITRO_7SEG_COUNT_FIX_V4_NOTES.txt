@@ -1,0 +1,11 @@
+Nitro 7-segment count fix v4
+
+Fixed:
+1. The 7-segment display no longer shows the 5-second nitro timer.
+2. It now shows only the remaining nitro uses:
+   new race = 3, after first trigger = 2, then 1, then 0.
+3. Removed the old SevenSeg_Update(fsr_active) countdown logic.
+4. Added SevenSeg_ShowNitroCount(count) and call it from the race loop.
+5. Updated wiring comments for the common 5611-style one-digit display:
+   PC7 -> Pin 7 segment a, not Pin 8.
+   COM should be Pin 3 and Pin 8 to GND.

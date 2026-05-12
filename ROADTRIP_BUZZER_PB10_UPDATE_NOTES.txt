@@ -1,0 +1,29 @@
+RoadTrip buzzer update
+======================
+
+Base:
+- LED finish-chase version.
+- UART telemetry remains removed / unused.
+- LED pins remain PB6, PB8 and PB9.
+- BTN3 confirmation mapping is unchanged.
+
+Buzzer hardware:
+- Buzzer uses PB10 through TIM2_CH3.
+- This matches the original project configuration:
+  BZZ_Pin = GPIO_PIN_10, BZZ_GPIO_Port = GPIOB.
+
+Added:
+- game_1/RoadTrip_Sound.h
+- game_1/RoadTrip_Sound.c
+
+Sound events added:
+- Menu confirmation / selection beeps.
+- 3, 2, 1 countdown beeps.
+- GO beep.
+- Coin collection beep.
+- Obstacle collision sound.
+- Game over descending sound.
+- Win ascending sound.
+
+Not added intentionally:
+- Road-edge sound is not added because the current obstacle layout sometimes requires driving close to the road edge.

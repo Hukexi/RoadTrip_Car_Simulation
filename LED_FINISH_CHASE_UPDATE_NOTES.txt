@@ -1,0 +1,8 @@
+RoadTrip LED finish chase update
+
+- UART remains removed. This build is still LED-only.
+- LED pins remain PB6, PB8 and PB9.
+- Added non-blocking RoadTrip_LED_WinChaseStep().
+- The LED chase now starts while engine->finish_flash_timer > 0, when the car reaches the finish zebra/checkered line.
+- The LED chase stops before switching to the YOU WIN screen.
+- Removed the previous blocking 900 ms win chase call from the win transition.

@@ -1,0 +1,1 @@
+Restored yellow/red road edges and kept player car visible on finish line.

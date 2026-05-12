@@ -1,0 +1,6 @@
+RoadTrip finish update:
+- Challenge target distance set to approximately 2500.
+- Finish gate moved slightly further down the road.
+- Finish completion now stops the car when the rear/bottom of the car reaches the checkered finish strip.
+- The car remains visible on the line during the finish hold period.
+- Other gameplay, HUD, score, lives, coins and obstacles were not changed.

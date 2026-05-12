@@ -1,0 +1,1 @@
+Updated finish sequence: the car now stops at the checkered finish line instead of flying upward. The FINISH banner is taller and the checkered line is wider and more polished.

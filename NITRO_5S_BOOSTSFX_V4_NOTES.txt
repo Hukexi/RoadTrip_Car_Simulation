@@ -1,0 +1,5 @@
+
+
+V5 update:
+- Nitro world scroll multiplier changed from 3.5x to 5.0x.
+- PB10 nitro sound redesigned from a musical up-sweep into a short jet-style cue: low ignition thump, non-musical turbine spool, broken high-frequency hiss bursts, and short afterburner tail.

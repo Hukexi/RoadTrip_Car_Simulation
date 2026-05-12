@@ -1,0 +1,5 @@
+Desert cactus update:
+- Replaced only the desert cactus drawing routine with the older Road.c cactus shape.
+- Kept current persistent background-element movement system, so cactus sprites scroll forward smoothly instead of popping in/out from row-based decoration.
+- Forest and coast rendering logic were not modified.
+- ST7789/RGB565 palette-index rendering path remains unchanged.

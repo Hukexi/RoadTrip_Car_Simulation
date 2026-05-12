@@ -1,0 +1,6 @@
+RoadTrip gameplay balance update:
+- Obstacles now rotate visibly: vehicle, rock, road barrier, oil.
+- Removed same-row double obstacle spawning.
+- Coins spawn as frequent short trails.
+- Challenge distance increased to 4200.
+- Finish line stays fixed near the top, and the car now drives forward through it before GOAL.

@@ -1,0 +1,7 @@
+RoadTrip gameplay tuning v4:
+- Balanced obstacle spawning so cars, rocks, road barriers and oil appear in rotation rather than mostly cars.
+- Allowed occasional two-obstacle situations, while keeping max active obstacles and collision spacing checks.
+- Slowed obstacle movement and extended spawn interval for fair lane switching.
+- Made coin trails shorter and more regular, with safer lane placement away from immediate hazards.
+- Challenge progress uses distance; finish line is now fixed near the far road and flashes as a goal target.
+- Removed full-screen white flash; finish uses a fixed checkered line + GOAL overlay.

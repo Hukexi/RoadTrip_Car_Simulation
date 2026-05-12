@@ -1,0 +1,14 @@
+Nitro Arcade Visual v3
+
+Changes from v2:
+1. Nitro duration now uses real milliseconds (HAL_GetTick), fixed at 3000 ms actual time.
+2. Nitro world scroll increased to 3.5x for a much more obvious arcade-speed boost.
+3. Nitro target speed increased for a stronger acceleration feel.
+4. Reworked twin-nozzle flame art:
+   - cleaner nozzle mouths near the rear of the car
+   - longer blue/purple outer plumes
+   - cyan mid flame and white-hot core
+   - shared underglow and small spark particles
+5. Reworked speed effect:
+   - removed glitch-like full-screen streaks
+   - replaced with cleaner road-edge motion streaks and near-car tyre blur.

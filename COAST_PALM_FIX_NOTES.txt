@@ -1,0 +1,1 @@
+Coast palm fixed: PALM_FULL sprite replaced with a coconut-palm silhouette and Road.c draw_palm uses the palm sprite only for Coast. Transparent index 255 is preserved. The project still uses the ST7789 RGB565 palette framebuffer, so no blue background is drawn.

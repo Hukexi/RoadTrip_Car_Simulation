@@ -1,0 +1,7 @@
+RoadTrip finish refinement:
+- Challenge distance changed to 3000.
+- Finish line appears only near the final section.
+- The player car now moves upward during the finish approach instead of staying still.
+- Final crossing animation moves the car through the fixed finish line.
+- Removed GOAL overlay and full-screen flash.
+- Finish arch is drawn after the car to avoid the car visually sitting on top of the banner.

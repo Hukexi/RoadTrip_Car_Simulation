@@ -1,0 +1,9 @@
+Nitro 5s + PB10 boost sound update
+
+Changes:
+1. Nitro duration changed from 3000 ms to 5000 ms using HAL_GetTick-based timing.
+2. PB10 boost sound redesigned as a short arcade-style nitro ignition cue:
+   low spool -> rapid rising sweep -> bright afterburner chirp -> short tail-off.
+3. Background music is paused only during the short PB10 boost cue and then resumed,
+   avoiding TIM2 frequency fighting between PA1 BGM and PB10 sound effect.
+4. Visual nitro effect and 3.5x world scrolling from ArcadeVisual v3 are kept.

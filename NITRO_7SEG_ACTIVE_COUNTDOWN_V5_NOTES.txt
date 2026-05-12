@@ -1,0 +1,12 @@
+Nitro + one-digit seven-segment update
+
+New behaviour:
+- The physical seven-segment display is blank when nitro is not active.
+- When the FSR trigger successfully starts nitro, boost animation, invincibility, 5x scroll speed, sound effect, and seven-segment countdown start together.
+- During nitro the display shows 5 -> 4 -> 3 -> 2 -> 1.
+- At the end it briefly shows 0, then turns off again.
+- There are still only 3 nitro activations per race. Pressing the FSR after all 3 uses are spent has no effect.
+
+Important fix:
+- Removed the old standby nitro-count display logic.
+- Removed the separate countdown that could run without actually activating nitro.

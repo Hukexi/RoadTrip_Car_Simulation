@@ -1,0 +1,1 @@
+Finish logic refined: challenge distance remains 3000; finish gate is smaller and placed in the middle/back road area; car approaches at normal pace and stops at the checkered line without flying upward. HUD untouched.

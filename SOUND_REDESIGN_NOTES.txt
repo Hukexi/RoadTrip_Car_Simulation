@@ -1,0 +1,52 @@
+RoadTrip Sound Redesign
+=======================
+
+All sound effects in game_1/RoadTrip_Sound.c have been redesigned
+to feel like a real mobile racing game (Hill Climb Racing / Mario Kart style).
+
+Changes from previous version:
+-------------------------------
+
+Coin:
+  OLD: single 1450Hz tone for 25ms
+  NEW: two-tone rising "ding-ding" (E6 → B6), bright and satisfying
+
+Crash:
+  OLD: single 220Hz drone for 90ms (sounds like a boring hum)
+  NEW: sharp 1800Hz impact spike + 4-step descending crunch sweep
+       (1800 → 1200 → 800 → 500 → 300 Hz), simulates real collision
+
+Countdown:
+  OLD: three single monotone beeps
+  NEW: punchy two-phase tick (loud spike + sustained body) at rising pitches
+       F5 / A5 / D6, mimics Mario Kart race-start metronome
+
+Go:
+  OLD: single 1650Hz beep
+  NEW: rising 3-note fanfare D6 → G6 → C7 (held), triumphant feel
+
+GameOver:
+  OLD: 3-step descend (620 → 390 → 220 Hz), abrupt
+  NEW: slower melancholy minor arpeggio A5 → F5 → D5 → A4 with gaps,
+       gives player time to feel the loss (more emotional)
+
+Win:
+  OLD: 3-note (820 → 1100 → 1500 Hz)
+  NEW: 5-note major fanfare C5 → E5 → G5 → E5 → C6, full victory jingle
+
+NavigateLow / NavigateHigh:
+  OLD: single beeps
+  NEW: two-tone directional blips (up = higher then lower, down = lower then higher)
+
+MenuConfirm:
+  OLD: single 1200Hz beep
+  NEW: two-tone C6 → G6 satisfying confirm sound
+
+play_confirm_beep() in Game_1.c:
+  Now routes to proper RoadTrip_Sound_Navigate* / MenuConfirm functions
+  instead of raw buzzer_tone calls.
+
+Volume levels used:
+  VOL_NORMAL = 40%  (navigation blips)
+  VOL_ACCENT = 55%  (confirm, coin, game-over)
+  VOL_LOUD   = 65%  (crash, countdown, go, win)

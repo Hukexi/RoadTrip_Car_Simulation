@@ -1,0 +1,25 @@
+RoadTrip Nitro Boost update (FSR pressure sensor on PA0 / A0)
+=============================================================
+
+Hardware logic:
+- Large FSR pressure sensor is used only as a nitro trigger, not as normal speed control.
+- Recommended circuit: 3.3V -> FSR -> PA0(A0 ADC input) -> 10k resistor -> GND.
+- Press threshold is 1800 ADC counts, release threshold is 850 counts, with 3 stable frames required.
+
+Gameplay:
+- Each race starts with 3 nitro boosts.
+- Pressing the FSR strongly triggers one 3-second boost.
+- Nitro boost rapidly ramps the car to high speed, speeds up road/obstacle/coin scrolling, adds blue/cyan exhaust trail and side speed lines.
+- During nitro, obstacle collisions do not reduce lives and obstacles are cleared.
+- The HUD temporarily shows BOOST and a boost duration bar. When not boosting, HUD shows N3/N2/N1/N0 as a temporary on-screen nitro counter until the separate 7-segment display is added.
+
+Files changed:
+- game_1/NitroSensor.c / .h: new FSR ADC trigger driver.
+- game_1/Game_1.c: reads PA0 pressure sensor and triggers nitro.
+- game_1/RacingEngine/RacingEngine.c / .h: nitro state, speed boost, invincibility, visual trail, HUD display.
+- game_1/RoadTrip_Sound.c / .h: short nitro launch sound cue.
+- CMakeLists.txt: added NitroSensor.c.
+
+Notes:
+- This version keeps BTN2 pause, PB10 buzzer, PA1 background buzzer, joystick, LCD, and existing LED behaviour.
+- Nitro uses PA0 / Arduino A0, which is free according to the provided pin map.

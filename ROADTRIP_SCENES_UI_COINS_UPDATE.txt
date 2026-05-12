@@ -1,0 +1,20 @@
+RoadTrip update: three selectable scenes, unified selection UI, and Subway-style coin trails.
+
+Main changes:
+1. Added scene selection before mode selection: Forest / Desert / Coast.
+2. Road rendering now uses scene palettes and scene-specific decorations:
+   - Forest: green grass, forest trees, cool sky.
+   - Desert: warm sand, dunes, cactus-like decorations.
+   - Coast: blue water/beach tones, wave lines, palm-like decorations.
+3. Selection screens share a cleaner card-based UI style.
+4. Coins now spawn as frequent short lane trails, similar to Subway-style collection routes.
+   The coin lane rotates and avoids nearby new obstacles when possible.
+5. Steering responsiveness was increased slightly for better lane changing.
+
+Files mainly changed:
+- game_1/Game_1.c
+- game_1/Road/Road.h
+- game_1/Road/Road.c
+- game_1/RacingEngine/RacingEngine.h
+- game_1/RacingEngine/RacingEngine.c
+- game_1/Player/Player.c
